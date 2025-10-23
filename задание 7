@@ -1,0 +1,67 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+	setlocale(LC_ALL, "RU");
+
+	cout << "выберете месяц: ";
+	int m;
+	cin >> m;
+
+	switch (m) {
+	case 1:
+		cout << "январь";
+		break;
+
+	case 2:
+		cout << "февраль";
+		break;
+
+	case 3:
+		cout << "март";
+		break;
+
+	case 4:
+		cout << "апрель";
+		break;
+
+	case 5:
+		cout << "май";
+		break;
+
+	case 6:
+		cout << "июнь";
+		break;
+
+	case 7:
+		cout << "июль";
+		break;
+
+	case 8:
+		cout << "август";
+		break;
+
+	case 9:
+		cout << "сентябрь";
+		break;
+
+	case 10:
+		cout << "октябрь";
+		break;
+
+	case 11:
+		cout << "ноябрь";
+		break;
+
+	case 12:
+		cout << "декабрь";
+		break;
+
+	default:
+		cout << "такого месяца нет";
+		break;
+	}
+
+	return 0;
+}
